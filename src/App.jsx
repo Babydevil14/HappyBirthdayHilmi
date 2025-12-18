@@ -94,7 +94,7 @@ const App = () => {
     setMicVolume(average);
 
     // Threshold for "blowing" (65 is good, lower is more sensitive)
-    if (average > 65) { 
+    if (average > 40) { 
       setIsCakeBlown(true);
       stopListening();
       return;
